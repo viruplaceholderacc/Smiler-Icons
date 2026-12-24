@@ -1,49 +1,50 @@
 /* ==UserStyle==
 @name Pm 6:06 Smilers Icon's
 @namespace github.com/viruplaceholderacc/Smiler-Icons
-@version 1.0.0
+@version 1.0.1
 @description I had a funny idea while shopping (For Chess.com)
 @author Viru
 ==/UserStyle== */
 @-moz-document domain("chess.com") {
-    /* Image URLs */
+    /* Images URLs so i can reuse them LOL */
     :root {
-        --q: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Death%20Smiler%20Template.png");
-        --k: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/King.png");
-        --p: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Pawn.png");
+        --normal: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Normal%20Smiler%20Template.png");
+        --death: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Death%20Smiler%20Template.png");
         --b: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Bishop.png");
-        --n: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Knight.png");
-        --r: url("https://raw.githubusercontent.com/viruplaceholderacc/Smiler-Icons/main/Rook.png");
     }
-    /* Queen */
+    /* Queen - Death Smiler */
     wc-chess-board:not(.flipped) .wq,
     wc-chess-board.flipped .bq {
-        background-image: var(--q) !important;
+        background-image: var(--death) !important;
         filter: brightness(0) saturate(100%) invert(15%) sepia(100%) saturate(7500%) !important;
     }
-    /* King */
+    /* King - Shadow (#000000) */
     wc-chess-board:not(.flipped) .wk,
     wc-chess-board.flipped .bk {
-        background-image: var(--k) !important;
+        background-image: var(--death) !important;
+        filter: brightness(0) !important;
     }
-    /* Pawn */
+    /* Pawn - Normal (#ff0000) */
     wc-chess-board:not(.flipped) .wp,
     wc-chess-board.flipped .bp {
-        background-image: var(--p) !important;
+        background-image: var(--normal) !important;
+        filter: brightness(0) saturate(100%) invert(15%) sepia(100%) saturate(7500%) !important;
     }
-    /* Bishop */
+    /* Bishop - Crazed Timer */
     wc-chess-board:not(.flipped) .wb,
     wc-chess-board.flipped .bb {
         background-image: var(--b) !important;
     }
-    /* Knight */
+    /* Knight - Sonic (#9600ff) */
     wc-chess-board:not(.flipped) .wn,
     wc-chess-board.flipped .bn {
-        background-image: var(--n) !important;
+        background-image: var(--normal) !important;
+        filter: brightness(0) saturate(100%) invert(12%) sepia(100%) saturate(7500%) hue-rotate(279deg) !important;
     }
-    /* Rook */
+    /* Rook - Hunter (#ffff00) */
     wc-chess-board:not(.flipped) .wr,
     wc-chess-board.flipped .br {
-        background-image: var(--r) !important;
+        background-image: var(--normal) !important;
+        filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(7500%) !important;
     }
 }
