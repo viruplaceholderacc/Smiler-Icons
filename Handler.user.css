@@ -18,13 +18,13 @@
         background-image: var(--death) !important;
         filter: brightness(0) saturate(100%) invert(15%) sepia(100%) saturate(7500%) !important;
     }
-    /* King - Shadow (0, 0, 0) */
+    /* King - Shadow */
     wc-chess-board:not(.flipped) .wk,
     wc-chess-board.flipped .bk {
         background-image: var(--death) !important;
         filter: brightness(0) !important;
     }
-    /* Pawn - Normal (255, 0, 0) */
+    /* Pawn - Normal */
     wc-chess-board:not(.flipped) .wp,
     wc-chess-board.flipped .bp {
         background-image: var(--normal) !important;
@@ -35,13 +35,13 @@
     wc-chess-board.flipped .bb {
         background-image: var(--b) !important;
     }
-    /* Knight - Sonic (150, 0, 255) */
+    /* Knight - Sonic */
     wc-chess-board:not(.flipped) .wn,
     wc-chess-board.flipped .bn {
         background-image: var(--normal) !important;
         filter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='c' color-interpolation-filters='sRGB'%3E%3CfeColorMatrix type='matrix' values='0.588235294 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3C/svg%3E#c") !important;
     }
-    /* Rook - Hunter (255, 255, 0) */
+    /* Rook - Hunter */
     wc-chess-board:not(.flipped) .wr,
     wc-chess-board.flipped .br {
         background-image: var(--normal) !important;
